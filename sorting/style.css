@@ -1,0 +1,26 @@
+body{
+    text-align:center;
+    font-family:Arial;
+    background: #F0EDE4;
+}
+#container{
+    border-radius: 14PX;
+    box-shadow: 8PX 8PX 10PX 14PX;
+    background: #004743;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 300px;
+    margin: 20px;
+}
+.bar{
+    width: 30px;
+    margin: 5px;
+    background: #9787F3;
+    color: white;
+    text-align: center;
+}
+.btn{
+    border-radius: 8px;
+    box-shadow: 8px 8px 10px;
+}
